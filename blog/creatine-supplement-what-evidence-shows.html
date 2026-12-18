@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Creatine | Ryan Robin MD</title>
+<meta name="description" content="Creatine is one of the most popular and best-studied supplements. What research shows about performance, muscle and strength gains in younger and older adults, and kidney safety. General education, not medical advice." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #0a1628;
+    --navy-mid: #132040;
+    --gold: #c8a96e;
+    --gold-light: #e8d5b0;
+    --cream: #f8f4ef;
+    --white: #ffffff;
+    --text-dark: #1a1a2e;
+    --text-mid: #4a5568;
+    --text-light: #718096;
+    --border: rgba(200, 169, 110, 0.2);
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-body); color: var(--text-dark); background: var(--cream); line-height: 1.7; }
+
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(10, 22, 40, 0.97); backdrop-filter: blur(12px);
+    padding: 0 4rem; display: flex; align-items: center; justify-content: space-between; height: 72px;
+  }
+  .nav-brand { font-family: var(--font-display); color: var(--white); font-size: 1.2rem; text-decoration: none; font-weight: 600; }
+  .nav-brand span { color: var(--gold); }
+  .nav-links { list-style: none; display: flex; align-items: center; gap: 2.5rem; }
+  .nav-links a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.9rem; letter-spacing: 0.02em; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta { background: var(--gold); color: var(--navy) !important; padding: 0.55rem 1.3rem; border-radius: 2px; font-weight: 500; }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--navy) !important; }
+  @media (max-width: 960px) { .nav-links { display: none; } nav { padding: 0 1.5rem; } }
+
+  main { max-width: 760px; margin: 0 auto; padding: 11rem 1.5rem 6rem; }
+
+  .post-eyebrow {
+    display: inline-flex; align-items: center; gap: 0.75rem;
+    font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 1.25rem; font-weight: 400;
+  }
+  .post-eyebrow::before { content: ''; display: block; width: 24px; height: 1px; background: var(--gold); }
+
+  .post-title {
+    font-family: var(--font-display); font-size: clamp(1.9rem, 4vw, 2.7rem);
+    font-weight: 600; color: var(--text-dark); line-height: 1.25; margin-bottom: 1rem;
+  }
+  .post-meta { color: var(--text-light); font-size: 0.88rem; margin-bottom: 3rem; }
+
+  .post-body h2 {
+    font-family: var(--font-display); font-size: 1.4rem; font-weight: 600;
+    color: var(--text-dark); margin: 2.5rem 0 1rem;
+  }
+  .post-body p { color: var(--text-mid); margin-bottom: 1.25rem; font-size: 1.02rem; }
+  .post-body ul { color: var(--text-mid); margin: 0 0 1.25rem 1.4rem; }
+  .post-body li { margin-bottom: 0.5rem; }
+  .post-body strong { color: var(--text-dark); }
+
+  .disclaimer {
+    background: var(--white); border: 1px solid var(--border); border-radius: 4px;
+    padding: 1.25rem 1.5rem; margin: 2.5rem 0; font-size: 0.9rem; color: var(--text-light);
+  }
+
+  .sources {
+    margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border);
+  }
+  .sources h3 {
+    font-family: var(--font-display); font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1rem;
+  }
+  .sources ol { margin-left: 1.4rem; color: var(--text-mid); font-size: 0.92rem; }
+  .sources li { margin-bottom: 0.6rem; }
+  .sources a { color: var(--navy-mid); }
+
+  .back-link { display: inline-block; margin-top: 3rem; color: var(--navy-mid); font-size: 0.9rem; text-decoration: none; }
+  .back-link:hover { color: var(--gold); }
+
+  footer { background: var(--navy); padding: 3rem 2rem; margin-top: 4rem; }
+  .footer-inner { max-width: 1100px; margin: 0 auto; text-align: center; }
+  .footer-brand { font-family: var(--font-display); color: var(--white); font-size: 1.3rem; margin-bottom: 0.5rem; }
+  .footer-brand span { color: var(--gold); }
+  .footer-tagline { color: rgba(255,255,255,0.6); font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .footer-links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .footer-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.85rem; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy { color: rgba(255,255,255,0.4); font-size: 0.78rem; }
+  .post-body ul { color: var(--text-mid); margin: 0 0 1.25rem 1.4rem; }
+  .post-body li { margin-bottom: 0.5rem; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Creatine: What the Evidence Shows About Performance, Muscle, and Safety",
+  "description": "Creatine is one of the most popular and best-studied supplements. What research shows about performance, muscle and strength gains in younger and older adults, and kidney safety. General education, not medical advice.",
+  "datePublished": "2026-12-18",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan Robin, MD",
+    "url": "https://ryanrobinmd.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ryan Robin MD",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ryanrobinmd.com/preview.jpg"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ryanrobinmd.com/blog/creatine-supplement-what-evidence-shows.html"
+  },
+  "image": "https://ryanrobinmd.com/preview.jpg",
+  "articleSection": "Sports Medicine Explained"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="/">Ryan Robin <span>MD</span></a>
+  <ul class="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#specialties">Specialties</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/#locations">Locations</a></li>
+    <li><a href="https://www.dulyhealthandcare.com/providers/ryan-robin-md" target="_blank" class="nav-cta">Book Now</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="post-eyebrow">Sports Medicine Explained</div>
+  <h1 class="post-title">Creatine: What the Evidence Shows About Performance, Muscle, and Safety</h1>
+  <div class="post-meta">December 18, 2026 · 4 min read</div>
+
+  <div class="post-body">
+    <p>Creatine is one of the most widely used supplements among athletes and gym-goers, and it is increasingly popular with older adults looking to maintain muscle. It also comes with persistent questions: Does it work? Is it safe for the kidneys? Here is what the research shows.</p>
+
+    <h2>What Is Creatine?</h2>
+    <p>Creatine is a naturally occurring compound involved in muscle energy. Studies have consistently shown that creatine supplementation increases creatine levels within muscle, which may help explain improvements in high-intensity exercise performance and greater training adaptations.<sup>1</sup></p>
+
+    <h2>Performance and Muscle</h2>
+    <p>The International Society of Sports Nutrition's position stand describes creatine as one of the most popular nutritional aids for athletes and summarizes a large body of evidence that it can improve high-intensity exercise performance and help athletes tolerate heavy training loads.<sup>1</sup></p>
+    <p>For muscle size, a 2023 meta-analysis of studies that measured muscle directly with MRI, CT, or ultrasound found that creatine combined with resistance training produced a <strong>small</strong> additional increase in muscle thickness compared with resistance training alone, with a slightly larger benefit in younger than older adults.<sup>2</sup></p>
+
+    <h2>Older Adults</h2>
+    <p>Age-related loss of muscle mass and strength can significantly affect function. A meta-analysis of 22 randomized trials with 721 older adults (average ages 57 to 70) found that creatine taken during resistance training led to greater gains than placebo in:<sup>3</sup></p>
+    <ul>
+      <li><strong>Lean tissue mass</strong> (about 1.4 kg more on average)</li>
+      <li><strong>Upper-body strength</strong> (chest press)</li>
+      <li><strong>Lower-body strength</strong> (leg press)</li>
+    </ul>
+    <p>Notably, these benefits were seen when creatine was paired with resistance training. Creatine is a complement to exercise, not a substitute for it.</p>
+
+    <h2>What About the Kidneys?</h2>
+    <p>Concern about kidney damage is the most common worry people raise about creatine. A systematic review and meta-analysis on this question concluded that creatine supplementation did not cause kidney damage in the amounts and durations studied.<sup>4</sup> The ISSN position stand similarly concluded that short- and long-term creatine supplementation has been safe and well tolerated in healthy people and in a number of patient populations studied.<sup>1</sup></p>
+    <p>It's still worth telling your doctor if you take creatine. People with existing kidney disease, or anyone with medical conditions or taking medications, should discuss supplements with their physician first.</p>
+
+    <h2>The Bottom Line</h2>
+    <p>Creatine is one of the best-studied supplements. It can support high-intensity performance and, combined with resistance training, modestly increase muscle size and strength, including in older adults.<sup>1,2,3</sup> Research in healthy people has not shown kidney harm in the amounts and durations studied.<sup>1,4</sup> As with any supplement, it's worth discussing with your physician, especially if you have medical conditions.</p>
+
+    <div class="disclaimer">
+      This article is for general educational purposes only and does not constitute medical advice, diagnosis, or treatment. It is not a substitute for evaluation by a qualified sports medicine physician. If you or your athlete is experiencing pain, please seek an in-person evaluation.
+    </div>
+
+    <div class="sources">
+      <h3>Sources</h3>
+      <ol>
+        <li>Kreider RB, Kalman DS, Antonio J, et al. <a href="https://doi.org/10.1186/s12970-017-0173-z" target="_blank" rel="noopener">"International Society of Sports Nutrition Position Stand: Safety and Efficacy of Creatine Supplementation in Exercise, Sport, and Medicine."</a> <em>Journal of the International Society of Sports Nutrition.</em> 2017;14:18.</li>
+        <li>Burke R, Piñero A, Coleman M, et al. <a href="https://doi.org/10.3390/nu15092116" target="_blank" rel="noopener">"The Effects of Creatine Supplementation Combined with Resistance Training on Regional Measures of Muscle Hypertrophy: A Systematic Review with Meta-Analysis."</a> <em>Nutrients.</em> 2023;15(9):2116.</li>
+        <li>Chilibeck PD, Kaviani M, Candow DG, Zello GA. <a href="https://doi.org/10.2147/OAJSM.S123529" target="_blank" rel="noopener">"Effect of Creatine Supplementation During Resistance Training on Lean Tissue Mass and Muscular Strength in Older Adults: A Meta-Analysis."</a> <em>Open Access Journal of Sports Medicine.</em> 2017;8:213-226.</li>
+        <li>de Souza e Silva A, Pertille A, Reis Barbosa CG, et al. <a href="https://doi.org/10.1053/j.jrn.2019.05.004" target="_blank" rel="noopener">"Effects of Creatine Supplementation on Renal Function: A Systematic Review and Meta-Analysis."</a> <em>Journal of Renal Nutrition.</em> 2019;29(6):480-489.</li>
+      </ol>
+    </div>
+
+    <a class="back-link" href="/blog/">&larr; Back to all posts</a>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">Ryan Robin <span>MD</span></div>
+    <div class="footer-tagline">Sports Medicine · Physical Medicine &amp; Rehabilitation · Duly Health and Care</div>
+    <div class="footer-links">
+      <a href="/#about">About</a>
+      <a href="/#specialties">Specialties</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#locations">Locations</a>
+      <a href="https://www.dulyhealthandcare.com/providers/ryan-robin-md" target="_blank">Duly Profile</a>
+      <a href="https://www.instagram.com/ryanrobin_md/" target="_blank">Instagram</a>
+    </div>
+    <div class="footer-copy">© 2026 ryanrobinmd.com · This site is for informational purposes only and does not constitute medical advice.</div>
+  </div>
+</footer>
+
+</body>
+</html>
