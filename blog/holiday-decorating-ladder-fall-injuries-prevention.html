@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Holiday Decorating Injuries | Ryan Robin MD</title>
+<meta name="description" content="Ladder falls send well over 100,000 people to U.S. emergency departments each year, most from injuries at home. What research shows about ladder and holiday decorating injuries and how to stay safe. General education, not medical advice." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #0a1628;
+    --navy-mid: #132040;
+    --gold: #c8a96e;
+    --gold-light: #e8d5b0;
+    --cream: #f8f4ef;
+    --white: #ffffff;
+    --text-dark: #1a1a2e;
+    --text-mid: #4a5568;
+    --text-light: #718096;
+    --border: rgba(200, 169, 110, 0.2);
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-body); color: var(--text-dark); background: var(--cream); line-height: 1.7; }
+
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(10, 22, 40, 0.97); backdrop-filter: blur(12px);
+    padding: 0 4rem; display: flex; align-items: center; justify-content: space-between; height: 72px;
+  }
+  .nav-brand { font-family: var(--font-display); color: var(--white); font-size: 1.2rem; text-decoration: none; font-weight: 600; }
+  .nav-brand span { color: var(--gold); }
+  .nav-links { list-style: none; display: flex; align-items: center; gap: 2.5rem; }
+  .nav-links a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.9rem; letter-spacing: 0.02em; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta { background: var(--gold); color: var(--navy) !important; padding: 0.55rem 1.3rem; border-radius: 2px; font-weight: 500; }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--navy) !important; }
+  @media (max-width: 960px) { .nav-links { display: none; } nav { padding: 0 1.5rem; } }
+
+  main { max-width: 760px; margin: 0 auto; padding: 11rem 1.5rem 6rem; }
+
+  .post-eyebrow {
+    display: inline-flex; align-items: center; gap: 0.75rem;
+    font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 1.25rem; font-weight: 400;
+  }
+  .post-eyebrow::before { content: ''; display: block; width: 24px; height: 1px; background: var(--gold); }
+
+  .post-title {
+    font-family: var(--font-display); font-size: clamp(1.9rem, 4vw, 2.7rem);
+    font-weight: 600; color: var(--text-dark); line-height: 1.25; margin-bottom: 1rem;
+  }
+  .post-meta { color: var(--text-light); font-size: 0.88rem; margin-bottom: 3rem; }
+
+  .post-body h2 {
+    font-family: var(--font-display); font-size: 1.4rem; font-weight: 600;
+    color: var(--text-dark); margin: 2.5rem 0 1rem;
+  }
+  .post-body p { color: var(--text-mid); margin-bottom: 1.25rem; font-size: 1.02rem; }
+  .post-body ul { color: var(--text-mid); margin: 0 0 1.25rem 1.4rem; }
+  .post-body li { margin-bottom: 0.5rem; }
+  .post-body strong { color: var(--text-dark); }
+
+  .disclaimer {
+    background: var(--white); border: 1px solid var(--border); border-radius: 4px;
+    padding: 1.25rem 1.5rem; margin: 2.5rem 0; font-size: 0.9rem; color: var(--text-light);
+  }
+
+  .sources {
+    margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border);
+  }
+  .sources h3 {
+    font-family: var(--font-display); font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1rem;
+  }
+  .sources ol { margin-left: 1.4rem; color: var(--text-mid); font-size: 0.92rem; }
+  .sources li { margin-bottom: 0.6rem; }
+  .sources a { color: var(--navy-mid); }
+
+  .back-link { display: inline-block; margin-top: 3rem; color: var(--navy-mid); font-size: 0.9rem; text-decoration: none; }
+  .back-link:hover { color: var(--gold); }
+
+  footer { background: var(--navy); padding: 3rem 2rem; margin-top: 4rem; }
+  .footer-inner { max-width: 1100px; margin: 0 auto; text-align: center; }
+  .footer-brand { font-family: var(--font-display); color: var(--white); font-size: 1.3rem; margin-bottom: 0.5rem; }
+  .footer-brand span { color: var(--gold); }
+  .footer-tagline { color: rgba(255,255,255,0.6); font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .footer-links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .footer-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.85rem; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy { color: rgba(255,255,255,0.4); font-size: 0.78rem; }
+  .post-body ul { color: var(--text-mid); margin: 0 0 1.25rem 1.4rem; }
+  .post-body li { margin-bottom: 0.5rem; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Holiday Decorating Injuries: Ladder Falls, Fractures, and Eye Safety",
+  "description": "Ladder falls send well over 100,000 people to U.S. emergency departments each year, most from injuries at home. What research shows about ladder and holiday decorating injuries and how to stay safe. General education, not medical advice.",
+  "datePublished": "2026-12-23",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan Robin, MD",
+    "url": "https://ryanrobinmd.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ryan Robin MD",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ryanrobinmd.com/preview.jpg"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ryanrobinmd.com/blog/holiday-decorating-ladder-fall-injuries-prevention.html"
+  },
+  "image": "https://ryanrobinmd.com/preview.jpg",
+  "articleSection": "Injury Prevention"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="/">Ryan Robin <span>MD</span></a>
+  <ul class="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#specialties">Specialties</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/#locations">Locations</a></li>
+    <li><a href="https://www.dulyhealthandcare.com/providers/ryan-robin-md" target="_blank" class="nav-cta">Book Now</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="post-eyebrow">Injury Prevention</div>
+  <h1 class="post-title">Holiday Decorating Injuries: Ladder Falls, Fractures, and Eye Safety</h1>
+  <div class="post-meta">December 23, 2026 · 4 min read</div>
+
+  <div class="post-body">
+    <p>Hanging lights on the gutters, topping the tree with a star, pulling bins down from the attic: the holidays put a lot of people on ladders who rarely climb one the rest of the year. Most of these projects go fine, but ladder falls are a real and often underappreciated source of serious injuries. Here is what the research shows, plus a look at a surprising source of holiday eye injuries.</p>
+
+    <h2>Ladder Injuries Are Common and Often Serious</h2>
+    <p>A national study of U.S. emergency department visits from 1990 through 2005 found:<sup>1</sup></p>
+    <ul>
+      <li>An average of about <strong>136,000 ladder-related injuries per year</strong>.</li>
+      <li><strong>Fractures</strong> were the most common type of injury (about 32%), and the legs and feet were the most frequently injured body parts.</li>
+      <li>Nearly <strong>10%</strong> of patients were hospitalized or transferred, about twice the rate for consumer product injuries overall.</li>
+      <li>About 97% of injuries with a recorded location happened in <strong>non-occupational settings</strong>, such as homes and farms.</li>
+      <li>Ladder injuries increased by more than 50% over the study period.</li>
+    </ul>
+
+    <h2>Head, Neck, and Spine Injuries</h2>
+    <p>Some of the most serious ladder injuries involve the head and spine. A study of ladder-related head, face, and neck fractures treated in U.S. emergency departments from 2009 to 2018 estimated more than 20,000 such fractures. Most happened at home, the average age was 53, and about a quarter of patients were older than 65. Facial fractures were most common, followed by fractures of the cervical spine (neck) and skull, and most patients under 18 or over 46 were admitted to the hospital.<sup>2</sup></p>
+    <p>Ladders were also among the three most common causes of lumbar (lower back) vertebral fractures seen in U.S. emergency departments from 2010 to 2018, along with falls on floors and stairs.<sup>3</sup></p>
+
+    <h2>A Holiday Eye Hazard</h2>
+    <p>A 2026 analysis of Christmas-related eye injuries treated in U.S. emergency departments over 20 years estimated nearly 15,000 visits, with more than 90% occurring between November and January. The leading causes were non-electric decorations (about 43%) and <strong>artificial Christmas trees</strong> (about 37%), and most injuries were corneal scratches or contusions. The authors recommended protective eyewear when assembling artificial trees and caution with decorations that shed particles.<sup>4</sup></p>
+
+    <h2>Tips for Safer Holiday Decorating</h2>
+    <ul>
+      <li><strong>Take ladder safety seriously</strong>, even for a "quick" job. Ladder falls frequently cause fractures and hospitalizations.<sup>1</sup></li>
+      <li><strong>Be extra cautious if you're older.</strong> Older adults are well represented among serious ladder-related head and neck fractures, and the authors suggest rigorous precautions for higher-risk groups, especially the elderly.<sup>2</sup></li>
+      <li><strong>Get help.</strong> Having someone steady the ladder and hand up decorations means less reaching and fewer trips up and down.</li>
+      <li><strong>Avoid icy or wet surfaces</strong> when setting up a ladder outdoors. (See our post on <a href="/blog/winter-slip-fall-injuries-ice-prevention-evidence.html">winter slips and falls</a>.)</li>
+      <li><strong>Wear eye protection</strong> when assembling an artificial tree.<sup>4</sup></li>
+      <li><strong>Seek care after a fall</strong> if there is significant pain, deformity, trouble bearing weight, neck or back pain, or any head injury symptoms.</li>
+    </ul>
+
+    <h2>The Bottom Line</h2>
+    <p>Ladder falls send well over 100,000 people to U.S. emergency departments each year, most from injuries at home, and they often cause fractures, including serious head, neck, and spine injuries.<sup>1,2,3</sup> A few precautions, including eye protection for tree assembly, can help keep holiday decorating from ending in the emergency room.<sup>4</sup> Happy holidays.</p>
+
+    <div class="disclaimer">
+      This article is for general educational purposes only and does not constitute medical advice, diagnosis, or treatment. It is not a substitute for evaluation by a qualified sports medicine physician. If you or your athlete is experiencing pain, please seek an in-person evaluation.
+    </div>
+
+    <div class="sources">
+      <h3>Sources</h3>
+      <ol>
+        <li>D'Souza AL, Smith GA, Trifiletti LB. <a href="https://doi.org/10.1016/j.amepre.2007.01.012" target="_blank" rel="noopener">"Ladder-Related Injuries Treated in Emergency Departments in the United States, 1990-2005."</a> <em>American Journal of Preventive Medicine.</em> 2007;32(5):413-418.</li>
+        <li>Barbat A, Partiali B, Oska S, Folbe A. <a href="https://doi.org/10.1016/j.jemermed.2020.04.022" target="_blank" rel="noopener">"Head, Face, and Neck Fractures Secondary to Ladder-Related Injuries Treated in United States Emergency Departments in 2009-2018."</a> <em>Journal of Emergency Medicine.</em> 2020;59(2):186-192.</li>
+        <li>Wakim J, Rajan T, Beschloss A, et al. <a href="https://doi.org/10.21037/jss-21-110" target="_blank" rel="noopener">"Etiologies, Incidence, and Demographics of Lumbar Vertebral Fractures in U.S. Emergency Departments."</a> <em>Journal of Spine Surgery.</em> 2022;8(1):21-28.</li>
+        <li>Peng W, Ho M, Zhou J, Rizzuto P. <a href="https://doi.org/10.1080/09286586.2026.2774123" target="_blank" rel="noopener">"Do You See What I See? A 20-Year National Analysis of Christmas-Related Ocular Trauma."</a> <em>Ophthalmic Epidemiology.</em> 2026:1-4.</li>
+      </ol>
+    </div>
+
+    <a class="back-link" href="/blog/">&larr; Back to all posts</a>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">Ryan Robin <span>MD</span></div>
+    <div class="footer-tagline">Sports Medicine · Physical Medicine &amp; Rehabilitation · Duly Health and Care</div>
+    <div class="footer-links">
+      <a href="/#about">About</a>
+      <a href="/#specialties">Specialties</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#locations">Locations</a>
+      <a href="https://www.dulyhealthandcare.com/providers/ryan-robin-md" target="_blank">Duly Profile</a>
+      <a href="https://www.instagram.com/ryanrobin_md/" target="_blank">Instagram</a>
+    </div>
+    <div class="footer-copy">© 2026 ryanrobinmd.com · This site is for informational purposes only and does not constitute medical advice.</div>
+  </div>
+</footer>
+
+</body>
+</html>
