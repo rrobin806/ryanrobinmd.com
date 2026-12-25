@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>IT Band Syndrome | Ryan Robin MD</title>
+<meta name="description" content="Iliotibial band syndrome is one of the most common causes of outer knee pain in runners. What research shows about risk factors, training load, and how well conservative treatment works. General education, not medical advice." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #0a1628;
+    --navy-mid: #132040;
+    --gold: #c8a96e;
+    --gold-light: #e8d5b0;
+    --cream: #f8f4ef;
+    --white: #ffffff;
+    --text-dark: #1a1a2e;
+    --text-mid: #4a5568;
+    --text-light: #718096;
+    --border: rgba(200, 169, 110, 0.2);
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-body); color: var(--text-dark); background: var(--cream); line-height: 1.7; }
+
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(10, 22, 40, 0.97); backdrop-filter: blur(12px);
+    padding: 0 4rem; display: flex; align-items: center; justify-content: space-between; height: 72px;
+  }
+  .nav-brand { font-family: var(--font-display); color: var(--white); font-size: 1.2rem; text-decoration: none; font-weight: 600; }
+  .nav-brand span { color: var(--gold); }
+  .nav-links { list-style: none; display: flex; align-items: center; gap: 2.5rem; }
+  .nav-links a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.9rem; letter-spacing: 0.02em; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta { background: var(--gold); color: var(--navy) !important; padding: 0.55rem 1.3rem; border-radius: 2px; font-weight: 500; }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--navy) !important; }
+  @media (max-width: 960px) { .nav-links { display: none; } nav { padding: 0 1.5rem; } }
+
+  main { max-width: 760px; margin: 0 auto; padding: 11rem 1.5rem 6rem; }
+
+  .post-eyebrow {
+    display: inline-flex; align-items: center; gap: 0.75rem;
+    font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 1.25rem; font-weight: 400;
+  }
+  .post-eyebrow::before { content: ''; display: block; width: 24px; height: 1px; background: var(--gold); }
+
+  .post-title {
+    font-family: var(--font-display); font-size: clamp(1.9rem, 4vw, 2.7rem);
+    font-weight: 600; color: var(--text-dark); line-height: 1.25; margin-bottom: 1rem;
+  }
+  .post-meta { color: var(--text-light); font-size: 0.88rem; margin-bottom: 3rem; }
+
+  .post-body h2 {
+    font-family: var(--font-display); font-size: 1.4rem; font-weight: 600;
+    color: var(--text-dark); margin: 2.5rem 0 1rem;
+  }
+  .post-body p { color: var(--text-mid); margin-bottom: 1.25rem; font-size: 1.02rem; }
+  .post-body ul { color: var(--text-mid); margin: 0 0 1.25rem 1.4rem; }
+  .post-body li { margin-bottom: 0.5rem; }
+  .post-body strong { color: var(--text-dark); }
+
+  .disclaimer {
+    background: var(--white); border: 1px solid var(--border); border-radius: 4px;
+    padding: 1.25rem 1.5rem; margin: 2.5rem 0; font-size: 0.9rem; color: var(--text-light);
+  }
+
+  .sources {
+    margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border);
+  }
+  .sources h3 {
+    font-family: var(--font-display); font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1rem;
+  }
+  .sources ol { margin-left: 1.4rem; color: var(--text-mid); font-size: 0.92rem; }
+  .sources li { margin-bottom: 0.6rem; }
+  .sources a { color: var(--navy-mid); }
+
+  .back-link { display: inline-block; margin-top: 3rem; color: var(--navy-mid); font-size: 0.9rem; text-decoration: none; }
+  .back-link:hover { color: var(--gold); }
+
+  footer { background: var(--navy); padding: 3rem 2rem; margin-top: 4rem; }
+  .footer-inner { max-width: 1100px; margin: 0 auto; text-align: center; }
+  .footer-brand { font-family: var(--font-display); color: var(--white); font-size: 1.3rem; margin-bottom: 0.5rem; }
+  .footer-brand span { color: var(--gold); }
+  .footer-tagline { color: rgba(255,255,255,0.6); font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .footer-links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .footer-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.85rem; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy { color: rgba(255,255,255,0.4); font-size: 0.78rem; }
+  .post-body ul { color: var(--text-mid); margin: 0 0 1.25rem 1.4rem; }
+  .post-body li { margin-bottom: 0.5rem; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "IT Band Syndrome: What the Evidence Says About Outer Knee Pain",
+  "description": "Iliotibial band syndrome is one of the most common causes of outer knee pain in runners. What research shows about risk factors, training load, and how well conservative treatment works. General education, not medical advice.",
+  "datePublished": "2026-12-25",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan Robin, MD",
+    "url": "https://ryanrobinmd.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ryan Robin MD",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ryanrobinmd.com/preview.jpg"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ryanrobinmd.com/blog/iliotibial-band-syndrome-it-band-knee-pain-evidence.html"
+  },
+  "image": "https://ryanrobinmd.com/preview.jpg",
+  "articleSection": "Common Injuries Explained"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="/">Ryan Robin <span>MD</span></a>
+  <ul class="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#specialties">Specialties</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/#locations">Locations</a></li>
+    <li><a href="https://www.dulyhealthandcare.com/providers/ryan-robin-md" target="_blank" class="nav-cta">Book Now</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="post-eyebrow">Common Injuries Explained</div>
+  <h1 class="post-title">IT Band Syndrome: What the Evidence Says About Outer Knee Pain</h1>
+  <div class="post-meta">December 25, 2026 · 4 min read</div>
+
+  <div class="post-body">
+    <p>Pain on the outside of the knee that starts a few miles into a run, and sometimes gets sharp enough to stop you, is a classic description of <strong>iliotibial band syndrome</strong>, or ITBS. It is one of the most common running injuries, and it's also common in cyclists and other endurance athletes.<sup>1,2</sup> If a holiday gift was new running shoes or a fitness tracker, here is what the research says about this frequent cause of knee pain.</p>
+
+    <h2>What Is the IT Band?</h2>
+    <p>The iliotibial band is a thick band of connective tissue that runs along the outside of the thigh from the hip to just below the knee. ITBS causes pain on the outer side of the knee and is generally considered an overuse injury.</p>
+
+    <h2>How Common Is It?</h2>
+    <ul>
+      <li>One systematic review describes ITBS as the <strong>second most common running injury</strong>.<sup>1</sup></li>
+      <li>A broader systematic review of running injuries found that ITBS accounted for about <strong>8%</strong> of running injuries in prevalence studies, alongside patellofemoral pain, shin splints, plantar fasciitis, and Achilles tendinopathy.<sup>3</sup></li>
+    </ul>
+
+    <h2>What Raises the Risk?</h2>
+    <p>Researchers have looked closely at how running mechanics relate to ITBS.</p>
+    <ul>
+      <li>A systematic review found that female runners who went on to develop ITBS showed greater <strong>hip adduction</strong> (the thigh moving inward toward the midline) and greater knee internal rotation during the stance phase of running. The authors noted limitations, including a small number of studies and small effect sizes.<sup>1</sup></li>
+      <li>A separate review of prospective studies found only limited evidence for greater peak hip adduction in female runners developing ITBS and concluded that, overall, evidence linking running mechanics to injury is sparse and inconsistent.<sup>4</sup></li>
+      <li>Training load matters too. In a study of novice runners, those who increased their weekly distance by more than 30% over two weeks appeared more vulnerable to a group of "distance-related" injuries that included ITBS.<sup>5</sup> (See our post on <a href="/blog/turkey-trot-new-runners-injury-risk-evidence.html">injury risk in new runners</a>.)</li>
+    </ul>
+
+    <h2>Treatment</h2>
+    <p>The good news is that most cases are treated without surgery.</p>
+    <ul>
+      <li>A systematic review comparing operative and nonoperative management found that <strong>conservative treatment consistently reduced pain</strong> in athletes with ITBS over follow-up of up to about 6 months. Surgery was reserved for athletes who did not respond, with reported return-to-sport rates of 81% to 100%.<sup>6</sup></li>
+      <li>That said, the quality of the evidence for specific conservative treatments is limited. An earlier systematic review of randomized trials found few high-quality studies and limited evidence that any individual treatment studied offered a significant benefit.<sup>2</sup></li>
+    </ul>
+    <p>A sports medicine evaluation can help confirm the diagnosis, rule out other causes of outer knee pain, and tailor a plan to the individual.</p>
+
+    <h2>The Bottom Line</h2>
+    <p>ITBS is one of the most common causes of knee pain in runners.<sup>1,3</sup> Hip mechanics and rapid increases in training distance may play a role, though the evidence is still developing.<sup>1,4,5</sup> Most people improve with conservative care, and surgery is reserved for the minority who don't.<sup>6</sup> (For another common cause of knee pain in runners, see our post on <a href="/blog/patellofemoral-pain-syndrome-runners-knee-evidence.html">runner's knee</a>.)</p>
+
+    <div class="disclaimer">
+      This article is for general educational purposes only and does not constitute medical advice, diagnosis, or treatment. It is not a substitute for evaluation by a qualified sports medicine physician. If you or your athlete is experiencing pain, please seek an in-person evaluation.
+    </div>
+
+    <div class="sources">
+      <h3>Sources</h3>
+      <ol>
+        <li>Aderem J, Louw QA. <a href="https://doi.org/10.1186/s12891-015-0808-7" target="_blank" rel="noopener">"Biomechanical Risk Factors Associated with Iliotibial Band Syndrome in Runners: A Systematic Review."</a> <em>BMC Musculoskeletal Disorders.</em> 2015;16:356.</li>
+        <li>Ellis R, Hing W, Reid D. <a href="https://doi.org/10.1016/j.math.2006.08.004" target="_blank" rel="noopener">"Iliotibial Band Friction Syndrome: A Systematic Review."</a> <em>Manual Therapy.</em> 2007;12(3):200-208.</li>
+        <li>Kakouris N, Yener N, Fong DTP. <a href="https://doi.org/10.1016/j.jshs.2021.04.001" target="_blank" rel="noopener">"A Systematic Review of Running-Related Musculoskeletal Injuries in Runners."</a> <em>Journal of Sport and Health Science.</em> 2021;10(5):513-522.</li>
+        <li>Ceyssens L, Vanelderen R, Barton C, Malliaras P, Dingenen B. <a href="https://doi.org/10.1007/s40279-019-01110-z" target="_blank" rel="noopener">"Biomechanical Risk Factors Associated with Running-Related Injuries: A Systematic Review."</a> <em>Sports Medicine.</em> 2019;49(7):1095-1115.</li>
+        <li>Nielsen RØ, Parner ET, Nohr EA, et al. <a href="https://doi.org/10.2519/jospt.2014.5164" target="_blank" rel="noopener">"Excessive Progression in Weekly Running Distance and Risk of Running-Related Injuries: An Association Which Varies According to Type of Injury."</a> <em>Journal of Orthopaedic and Sports Physical Therapy.</em> 2014;44(10):739-747.</li>
+        <li>Bolia IK, Gammons P, Scholten DJ, Weber AE, Waterman BR. <a href="https://doi.org/10.1016/j.asmr.2020.04.001" target="_blank" rel="noopener">"Operative Versus Nonoperative Management of Distal Iliotibial Band Syndrome: Where Do We Stand? A Systematic Review."</a> <em>Arthroscopy, Sports Medicine, and Rehabilitation.</em> 2020;2(4):e399-e415.</li>
+      </ol>
+    </div>
+
+    <a class="back-link" href="/blog/">&larr; Back to all posts</a>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">Ryan Robin <span>MD</span></div>
+    <div class="footer-tagline">Sports Medicine · Physical Medicine &amp; Rehabilitation · Duly Health and Care</div>
+    <div class="footer-links">
+      <a href="/#about">About</a>
+      <a href="/#specialties">Specialties</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#locations">Locations</a>
+      <a href="https://www.dulyhealthandcare.com/providers/ryan-robin-md" target="_blank">Duly Profile</a>
+      <a href="https://www.instagram.com/ryanrobin_md/" target="_blank">Instagram</a>
+    </div>
+    <div class="footer-copy">© 2026 ryanrobinmd.com · This site is for informational purposes only and does not constitute medical advice.</div>
+  </div>
+</footer>
+
+</body>
+</html>
